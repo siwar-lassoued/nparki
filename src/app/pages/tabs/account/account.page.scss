@@ -1,0 +1,122 @@
+ion-content {
+    --background: #297ccf;
+    border-radius: 25px;
+    padding-bottom: 18vh;
+    ion-list {
+      margin: 0 4vh;
+      border-radius: 20px;
+      box-shadow: 0 0 3px 0 var(--ion-color-medium);
+      ion-segment {
+        --background: var(--ion-color-primary-contrast);
+        border-radius: 20px;
+        border: 1px solid lightgray;
+        --margin-top: 5px;
+        --margin-bottom: 5px;
+        ion-segment-button {
+          --background-checked: var(--ion-color-primary);
+          --indicator-color: var(--ion-color-primary);
+          --border-radius: 20px;
+          --color: var(--ion-color-primary);
+          --color-checked: var(--ion-color-primary-contrast);
+        }
+      }
+    }
+  }
+  ion-card.profile-content {
+    --background: #151623; // white background
+    border-radius: 20px; // rounded corners
+    padding: 20px; // add some padding
+    width: 90%;
+    height: 50%; // make the card a bit wider
+    margin: 20px auto; // center the card horizontally
+  
+   .image {
+      margin-bottom: 20px; // add some space between the image and the text
+      ion-avatar {
+        width: 200px; // make the avatar a bit larger
+        height: 200px;
+        border: 3px solid #ddd; // add a border to the avatar
+        border-radius: 50%; // make the avatar circular
+      }
+    }
+  
+    ion-item.profile {
+      --background: transparent; // transparent background
+      ion-label {
+        text-align: center; // center the text
+        ion-text {
+          font-size: 25px; // make the text a bit larger
+          font-weight: bold; // make the text bold
+          color: #33c1c3; // dark gray text color
+        }
+        p {
+          font-size: 20px; // make the paragraph text smaller
+          font-weight: normal; // normal font weight
+          color: #666; // medium gray text color
+        }
+      }
+    }
+  }
+  ion-card.options {
+    position: absolute;
+    width: 80%;
+    margin: auto;  
+    top: 0;
+    left: 50%;
+    transform: translateY(40vh) translateX(-50%);
+    --background: var(--ion-color-secondary);
+    border-radius: 25px;
+    ion-row {
+      padding-bottom: 1.5vh;
+      ion-col {
+        ion-label {
+          text-align: -webkit-center;
+          // letter-spacing: 0.3px;
+          ion-avatar {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 4vh;
+            height: 4vh;
+            background-color: var(--ion-color-light);
+            border-radius: 50%;
+            ion-icon {
+              font-size: 1.3rem;
+            }
+          }
+          p {
+            margin-top: 5px;
+            ion-text {
+              font-size: 0.85rem;
+              font-weight: 500;
+            }
+          }
+        }
+        &.ion-margin-horizontal {
+          margin: 0 16px;
+        }
+      }
+    }
+  }
+  
+  .paddingTop {
+    padding-top: 1.5vh;
+  }
+  ion-button[expand="full"] {
+    position: absolute;
+    bottom: 9vh; /* moved to the bottom of the screen */
+    left: 50%;
+    transform: translateX(-50%); /* centered horizontally */
+    --background: var(--ion-color-primary);
+    --background-activated: var(--ion-color-primary-contrast);
+    --background-focused: var(--ion-color-primary-contrast);
+    --background-hover: var(--ion-color-primary-contrast);
+    --color: var(--ion-color-primary-contrast);
+    --border-radius: 50px; /* softer shape */
+    --padding-top: 15px;
+    --padding-bottom: 15px;
+    font-size: 18px;
+    font-weight: bold;
+    box-shadow: 0 0 3px 0 var(--ion-color-medium);
+    width: 80%; /* made the button wider */
+  }

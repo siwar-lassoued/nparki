@@ -1,0 +1,36 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/account"></ion-back-button>
+    </ion-buttons>
+    <ion-title>Profile</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+  <ion-card>
+    <ion-card-header>
+      <ion-card-title>Profile Information</ion-card-title>
+    </ion-card-header>
+    <ion-card-content>
+      <form [formGroup]="profileForm">
+        <ion-item>
+          <ion-label>name:</ion-label>
+          <ion-input formControlName="nom" [value]="userProfile?.nom"></ion-input>
+        </ion-item>
+        <ion-item>
+          <ion-label>Email:</ion-label>
+          <ion-input formControlName="email" [value]="userProfile?.email"></ion-input>
+        </ion-item>
+        <ion-item>
+          <ion-label>Phone Number:</ion-label>
+          <ion-input formControlName="number" [value]="userProfile?.number"></ion-input>
+        </ion-item>
+        <ion-button expand="block" color="primary" (click)="updateProfile()">Update Profile</ion-button>
+        <div *ngIf="errorMessage">
+          <ion-text color="danger">{{ errorMessage }}</ion-text>
+        </div>
+      </form>
+    </ion-card-content>
+  </ion-card>
+</ion-content>

@@ -1,0 +1,19 @@
+<ion-content [fullscreen]="true">
+  <ion-card class="login-card">
+    <ion-card-header (ionChange)="segmentChanged($event)" >
+      <ion-segment [value]="segmentValue">
+        <ion-segment-button value="1">
+          <ion-label>sign-in</ion-label>
+        </ion-segment-button>
+        <ion-segment-button value="2">
+          <ion-label>sign-up</ion-label>
+        </ion-segment-button>
+      </ion-segment>
+    </ion-card-header>
+    <ion-card-content>
+      <img src="assets/imgs/logo.jpg" alt="" width="40%" height="40%">
+    </ion-card-content>
+  </ion-card>
+<app-sign-in *ngIf="segmentValue =='1'"></app-sign-in>
+<app-sign-up *ngIf="segmentValue =='2'"></app-sign-up>
+</ion-content>

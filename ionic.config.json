@@ -1,0 +1,7 @@
+{
+  "name": "nparki",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}

@@ -1,0 +1,15 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>Request Password Reset</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+  <form (ngSubmit)="requestReset()" [formGroup]="form" class="ion-padding">
+    <ion-item>
+      <ion-label>Email</ion-label>
+      <ion-input formControlName="email" type="email" placeholder="Enter your email"></ion-input>
+    </ion-item>
+    <ion-button expand="full" type="submit">Send Reset Email</ion-button>
+  </form>
+</ion-content>

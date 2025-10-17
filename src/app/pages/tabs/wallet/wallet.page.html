@@ -1,0 +1,19 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>Transaction History</ion-title>
+    <ion-buttons slot="end">
+      <ion-button (click)="navigateToPaymentMethod()">Add Money</ion-button>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+  <ion-list>
+    <ion-item *ngFor="let transaction of transactions">
+      <ion-label>
+        {{ transaction.timestamp | date:'short' }}: {{ transaction.amount | currency }}
+        <ion-note item-end>{{ transaction.type === 'credit' ? '+' : '-' }} {{ transaction.amount | currency }}</ion-note>
+      </ion-label>
+    </ion-item>
+  </ion-list>
+</ion-content>

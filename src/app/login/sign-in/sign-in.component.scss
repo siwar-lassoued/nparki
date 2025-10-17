@@ -1,0 +1,114 @@
+ion-icon {
+  font-size: 1.8rem;
+  margin: 0 2vh;
+}
+ion-content {
+  --background: #ffffff;
+
+  .login-card {
+    margin: 5% auto;  // Adjusted from 10% to 5% to move the card more to the top
+    width: 90%;
+    max-width: 400px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+
+    ion-card-header {
+      background: #3880ff;
+      border-top-left-radius: 10px;
+      border-top-right-radius: 10px;
+      padding: 0;
+
+      ion-segment {
+        width: 100%;
+
+        ion-segment-button {
+          --indicator-color: rgb(255, 255, 255);
+          --indicator-height: 4px;
+          color: white;
+
+          &.segment-checked {
+            color: #213d6e;
+            background: white;
+          }
+        }
+      }
+    }
+
+    ion-card-content {
+      text-align: center;
+
+      h1 {
+        margin-bottom: 20px;
+        color: #3880ff;
+      }
+
+      ion-grid {
+        padding: 0;
+
+        ion-row {
+          margin-bottom: 10px;
+
+          ion-col {
+            ion-label {
+              display: block;
+              margin-bottom: 5px;
+              color: #ffffff;
+            }
+
+            ion-input {
+              border: 1px solid #ccc;
+              border-radius: 5px;
+              padding: 10px;
+              font-size: 16px;
+            }
+
+            ion-checkbox {
+              --background: #fff;
+              --border-color: #3880ff;
+              --checkmark-color: #ffffff;
+              --color-checked: #3880ff;
+            }
+
+            a {
+              color: #3880ff;
+              text-decoration: none;
+
+              &:hover {
+                text-decoration: underline;
+              }
+            }
+          }
+        }
+
+        ion-grid {
+          ion-row {
+            ion-col {
+              ion-button {
+                width: 100%;
+                --background: #3880ff;
+                --border-radius: 5px;
+
+                &:hover {
+                  --background: #4c8dff;
+                }
+              }
+            }
+          }
+        }
+
+        ion-row:last-of-type {
+          ion-col {
+            a {
+              color: #3880ff;
+              text-decoration: none;
+
+              &:hover {
+                text-decoration: underline;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

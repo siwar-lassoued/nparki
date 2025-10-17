@@ -1,0 +1,32 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/cars"></ion-back-button>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+  <ion-card>
+    <ion-card-header>
+      <ion-card-title>Car Information</ion-card-title>
+    </ion-card-header>
+    <ion-card-content>
+      <form [formGroup]="addCarForm">
+        <ion-item>
+          <ion-label>Plate Number:</ion-label>
+          <ion-input formControlName="serial"></ion-input>
+        </ion-item>
+        <ion-item>
+          <ion-label>Brand:</ion-label>
+          <ion-input formControlName="brand"></ion-input>
+        </ion-item>
+        <ion-item>
+          <ion-label>Type:</ion-label>
+          <ion-input formControlName="type"></ion-input>
+        </ion-item>
+        <ion-button expand="block" color="primary" (click)="addCar()">Add Car</ion-button>
+      </form>
+    </ion-card-content>
+  </ion-card>
+</ion-content>

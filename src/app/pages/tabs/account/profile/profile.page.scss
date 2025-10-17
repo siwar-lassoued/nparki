@@ -1,0 +1,73 @@
+// profile.page.scss
+
+ion-header {
+    --background: #3880ff;
+    --color: rgb(199, 183, 183);
+  
+    ion-toolbar {
+      --background: #3880ff;
+      --color: white;
+    }
+  
+    ion-title {
+      font-size: 1.5rem;
+      font-weight: bold;
+    }
+  
+    ion-back-button {
+      color: white;
+    }
+  }
+  
+  ion-content {
+    --background: #fdfdfd;
+    padding: 16px;
+  
+    ion-card {
+      --background: rgb(255, 255, 255);
+      --box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1);
+      border-radius: 8px;
+  
+      ion-card-header {
+        border-bottom: 1px solid #e0e0e0;
+      }
+  
+      ion-card-title {
+        font-size: 1.25rem;
+        font-weight: 500;
+        color: #3880ff;
+      }
+  
+      ion-card-content {
+        form {
+          display: flex;
+          flex-direction: column;
+          gap: 16px;
+  
+          ion-item {
+            --background: transparent;
+            --inner-padding-end: 0;
+            --inner-padding-start: 0;
+            --padding-start: 0;
+            --padding-end: 0;
+  
+            ion-label {
+              font-weight: 500;
+              color: #3880ff;
+            }
+  
+            ion-input {
+                color: #3880ff;
+              --padding-start: 8px;
+            }
+          }
+  
+          ion-button {
+            margin-top: 16px;
+            --border-radius: 4px;
+          }
+        }
+      }
+    }
+  }
+  

@@ -1,0 +1,31 @@
+<div class="settings">
+  <h2>{{ 'SETTINGS' | translate }}</h2>
+  <form (ngSubmit)="saveSettings()">
+    <div>
+      <label>
+        {{ 'NOTIFICATIONS' | translate }}:
+        <input type="checkbox" [(ngModel)]="settings.notificationsEnabled" name="notificationsEnabled" />
+      </label>
+    </div>
+    <div>
+      <label>
+        {{ 'LANGUAGE' | translate }}:
+        <select [(ngModel)]="settings.language" name="language" (change)="saveSettings()">
+          <option value="en">English</option>
+          <option value="fr">Français</option>
+          <!-- Add more languages as needed -->
+        </select>
+      </label>
+    </div>
+    <div>
+      <label>
+        {{ 'THEME' | translate }}:
+        <select [(ngModel)]="settings.theme" name="theme" (change)="saveSettings()">
+          <option value="light">{{ 'LIGHT' | translate }}</option>
+          <option value="dark">{{ 'DARK' | translate }}</option>
+        </select>
+      </label>
+    </div>
+    <button type="submit">{{ 'SAVE' | translate }}</button>
+  </form>
+</div>

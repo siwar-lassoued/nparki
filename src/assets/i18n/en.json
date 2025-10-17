@@ -1,0 +1,10 @@
+{
+    "HELLO": "Hello",
+    "SETTINGS": "Settings",
+    "NOTIFICATIONS": "Notifications",
+    "LANGUAGE": "Language",
+    "THEME": "Theme",
+    "LIGHT": "Light",
+    "DARK": "Dark",
+    "SAVE": "Save"
+  }

@@ -1,0 +1,53 @@
+.settings {
+    padding: 30px;
+    background-color: #f8f9fa; // Light gray background
+    border-radius: 8px;
+    box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+  
+    h2 {
+      font-size: 1.2rem;
+      font-weight: bold;
+      color: #333;
+    }
+  
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+  
+      div {
+        display: flex;
+        align-items: center;
+        justify-content: space-between; // Align label and input/select
+  
+        label {
+          font-size: 0.9rem;
+          color: #666;
+        }
+  
+        input[type="checkbox"],
+        select {
+          padding: 8px;
+          border: 1px solid #ccc;
+          border-radius: 4px;
+          font-size: 0.9rem;
+        }
+      }
+  
+      button {
+        align-self: flex-end;
+        padding: 12px 20px;
+        border: none;
+        background-color: #007bff;
+        color: #fff;
+        cursor: pointer;
+        border-radius: 4px;
+        transition: background-color 0.3s ease;
+  
+        &:hover {
+          background-color: #0069d9;
+        }
+      }
+    }
+  }
+  
